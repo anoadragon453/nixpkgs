@@ -15,14 +15,14 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "reprepro";
-  version = "5.4.7";
+  version = "5.3.1";
 
   src = fetchFromGitLab {
     domain = "salsa.debian.org";
     owner = "debian";
     repo = "reprepro";
     tag = "reprepro-${finalAttrs.version}";
-    hash = "sha256-bGfVWOmcXvaE+t9jiZFrnaUTKVPJqGqbPFyThhKK8gQ=";
+    hash = "sha256-DS4mAjWRFNsv9Vg3uf26WE25ldEg7ywDU6Ty8Ns45xc=";
   };
 
   buildInputs = [
